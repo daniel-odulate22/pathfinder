@@ -198,4 +198,6 @@ Pathfinder is an experimental prototype. The core detection, question-answering,
 
 ## License
 
-No project license has been selected yet. Check the licensing terms of all dependencies and model weights before redistribution or commercial use.
+This project is licensed under the [MIT License](LICENSE).
+
+The MIT License applies to the Pathfinder project code. Third-party dependencies, pretrained model weights, and other externally sourced assets remain subject to their respective licenses and terms. Please review those terms before redistributing or using them commercially.
